@@ -1,4 +1,4 @@
-Welcome to the newtopia2 wiki!
+This is a technical Wiki describing how the underlying systems functions and some design choice discussion. Post development this will be moved to the developer wiki and a more layperson description of the game will live here.
 
 ## Systems
 
