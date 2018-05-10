@@ -1,0 +1,1 @@
+Aspects can be thought of as properties of Entities. They are defined in both code and data and therefore an integrity check is required during generation to maintain sanity.
