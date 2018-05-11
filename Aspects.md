@@ -1,1 +1,3 @@
-Aspects can be thought of as properties of Entities. They are defined in both code and data and therefore an integrity check is required during generation to maintain sanity.
+Aspects can be thought of as properties of Entities. They are defined in both code and data and therefore an integrity check is required during generation to maintain consistency.
+
+The primary use case is to apply data elements to Entities e.g. Amount generates an amount property that can mutated by a related Effect. These property-generators are called 'Qualities' and have a name and a data_type (Choices of MmodelFields derived from Django). When a system generates Entities that assign to their respective Component it creates a game model that includes the Qualities of its related Aspect as attributes.
